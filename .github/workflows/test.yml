@@ -1,0 +1,71 @@
+name: Test Mining Detection System
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: [3.8, 3.9, '3.10', 3.11]
+
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v4
+      with:
+        python-version: ${{ matrix.python-version }}
+    
+    - name: Install system dependencies (Ubuntu)
+      if: matrix.os == 'ubuntu-latest'
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y gdal-bin libgdal-dev
+    
+    - name: Install system dependencies (macOS)
+      if: matrix.os == 'macos-latest'
+      run: |
+        brew install gdal
+    
+    - name: Install Python dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    
+    - name: Generate sample data
+      run: |
+        python scripts/create_sample_data.py inputs
+    
+    - name: Test mining detection
+      run: |
+        python scripts/detect_mining.py inputs/red_band.tif inputs/nir_band.tif inputs/swir_band.tif outputs
+    
+    - name: Test spatial analysis
+      run: |
+        python scripts/mask_to_polygons.py outputs/mining_mask.tif inputs/lease_boundaries.shp outputs
+    
+    - name: Test volume computation
+      run: |
+        python scripts/compute_volume.py inputs/dem.tif outputs/mining_polygons.shp outputs
+    
+    - name: Test visualization
+      run: |
+        python scripts/visualize_and_report.py outputs
+    
+    - name: Test complete pipeline
+      run: |
+        python run_pipeline.py --skip-visualization
+    
+    - name: Upload test artifacts
+      uses: actions/upload-artifact@v3
+      if: always()
+      with:
+        name: test-outputs-${{ matrix.os }}-py${{ matrix.python-version }}
+        path: outputs/
+        retention-days: 7

@@ -1,0 +1,8 @@
+# This directory will contain all analysis results
+# Generated files will include:
+# - mining_mask.tif
+# - mining_polygons.shp
+# - mining_stats.csv
+# - volume_results.csv
+# - mining_map.html
+# - mining_report.pdf
