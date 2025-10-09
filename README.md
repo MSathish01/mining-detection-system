@@ -1,6 +1,6 @@
 # Intelligent Mining Area Detection & Compliance Monitoring System
 
-A fully functional prototype system that automatically detects mining areas from satellite imagery, identifies illegal mining activities beyond authorized lease boundaries, estimates excavation depth and volume, and generates comprehensive reports with interactive visualizations.
+A fully functional prototype system that automatically detects mining areas from satellite imagery, identifies illegal mining activities beyond authorized lease boundaries, estimates excavation depth and volume, and generates comprehensive reports with interactive visualizations.   https://mining-area-detection--updated-q9wgmsdw.web.app/
 
 ## Features
 
