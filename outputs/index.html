@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Mining Detection & Compliance Monitoring System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .dashboard-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .dashboard-card h3 {
+            color: #4a5568;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .dashboard-card .icon {
+            font-size: 1.8rem;
+            margin-right: 10px;
+        }
+        
+        .dashboard-card p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .dashboard-card .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-align: center;
+            width: 100%;
+        }
+        
+        .dashboard-card .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .features {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .features h2 {
+            color: #4a5568;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .feature-item .check {
+            color: #28a745;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        .stats {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .stats h2 {
+            color: #4a5568;
+            margin-bottom: 20px;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .stat-item {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛰️ Mining Detection System</h1>
+            <p>AI-Powered Satellite Surveillance for Mining Compliance Monitoring</p>
+            <p><strong>SIH25232 - Smart India Hackathon 2025</strong></p>
+        </div>
+        
+        <div class="features">
+            <h2>🎯 System Capabilities</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <span class="check">✅</span>
+                    <span>Automated Mining Detection</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check">✅</span>
+                    <span>Legal Compliance Monitoring</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check">✅</span>
+                    <span>3D Terrain Visualization</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check">✅</span>
+                    <span>Volume Estimation</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check">✅</span>
+                    <span>Government Reports</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check">✅</span>
+                    <span>Real-time Monitoring</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check">✅</span>
+                    <span>Multi-sensor Analysis</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check">✅</span>
+                    <span>Interactive Dashboards</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <h2>📊 System Performance</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">85%+</div>
+                    <div class="stat-label">Detection Accuracy</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2 min</div>
+                    <div class="stat-label">Processing Time</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">90%</div>
+                    <div class="stat-label">Cost Reduction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Monitoring</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <h3><span class="icon">🎛️</span>Enhanced Dashboard</h3>
+                <p>Complete mining analysis with NTRO integration, legal compliance monitoring, and comprehensive statistics.</p>
+                <a href="enhanced_mining_dashboard.html" class="btn">Open Enhanced Dashboard</a>
+            </div>
+            
+            <div class="dashboard-card">
+                <h3><span class="icon">🗺️</span>Interactive Map</h3>
+                <p>Explore detected mining areas on an interactive map with detailed polygon information and legal status.</p>
+                <a href="mining_map.html" class="btn">Open Interactive Map</a>
+            </div>
+            
+            <div class="dashboard-card">
+                <h3><span class="icon">🏔️</span>3D Visualization</h3>
+                <p>Interactive 3D terrain visualization with mining area overlays and cross-sectional analysis.</p>
+                <a href="mining_3d_interactive.html" class="btn">Open 3D Viewer</a>
+            </div>
+            
+            <div class="dashboard-card">
+                <h3><span class="icon">📊</span>Standard Dashboard</h3>
+                <p>Mining detection results with statistical analysis, charts, and comprehensive data visualization.</p>
+                <a href="mining_dashboard.html" class="btn">Open Standard Dashboard</a>
+            </div>
+            
+            <div class="dashboard-card">
+                <h3><span class="icon">📈</span>Real-time Monitor</h3>
+                <p>Live monitoring dashboard with real-time updates, alerts, and continuous surveillance capabilities.</p>
+                <a href="realtime_monitoring_dashboard.html" class="btn">Open Real-time Monitor</a>
+            </div>
+            
+            <div class="dashboard-card">
+                <h3><span class="icon">🎯</span>3D Comprehensive</h3>
+                <p>Advanced 3D analysis with multiple visualization modes, volume calculations, and terrain analysis.</p>
+                <a href="mining_3d_comprehensive.html" class="btn">Open 3D Analysis</a>
+            </div>
+        </div>
+        
+        <div class="features">
+            <h2>📋 Available Reports & Data</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <span class="check">📄</span>
+                    <a href="mining_report.pdf" style="text-decoration: none; color: #333;">Technical Mining Report (PDF)</a>
+                </div>
+                <div class="feature-item">
+                    <span class="check">📄</span>
+                    <a href="official_mining_report_NTRO_Study_Area.pdf" style="text-decoration: none; color: #333;">Official NTRO Report (PDF)</a>
+                </div>
+                <div class="feature-item">
+                    <span class="check">📄</span>
+                    <a href="official_mining_report_Sample_District.pdf" style="text-decoration: none; color: #333;">Sample District Report (PDF)</a>
+                </div>
+                <div class="feature-item">
+                    <span class="check">📊</span>
+                    <a href="mining_stats.csv" style="text-decoration: none; color: #333;">Mining Statistics (CSV)</a>
+                </div>
+                <div class="feature-item">
+                    <span class="check">📊</span>
+                    <a href="volume_results.csv" style="text-decoration: none; color: #333;">Volume Analysis (CSV)</a>
+                </div>
+                <div class="feature-item">
+                    <span class="check">🗂️</span>
+                    <a href="ntro_analysis_report.txt" style="text-decoration: none; color: #333;">NTRO Analysis Report</a>
+                </div>
+                <div class="feature-item">
+                    <span class="check">🗂️</span>
+                    <a href="enhanced_mining_report.txt" style="text-decoration: none; color: #333;">Enhanced Mining Report</a>
+                </div>
+                <div class="feature-item">
+                    <span class="check">🖼️</span>
+                    <a href="mining_3d_matplotlib.png" style="text-decoration: none; color: #333;">3D Terrain Plot (PNG)</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>🎯 <strong>Smart India Hackathon 2025 - Problem Statement SIH25232</strong></p>
+            <p>Intelligent Mining Area Detection & Compliance Monitoring System</p>
+            <p>Developed with ❤️ for sustainable mining and environmental protection</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -116,8 +116,10 @@ outputs/*.png
 outputs/*.jpg
 outputs/*.jpeg
 outputs/*.pdf
-outputs/*.html
 outputs/*.csv
+
+# Allow index.html for deployment
+!outputs/index.html
 
 # Keep .gitkeep files
 !outputs/.gitkeep
@@ -151,3 +153,11 @@ inputs/*.shx
 inputs/*.dbf
 inputs/*.prj
 inputs/*.cpg
+
+# Node modules and Firebase
+node_modules/
+.firebase/
+firebase-debug.log
+.firebaserc
+firebase.json
+dir/
