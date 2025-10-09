@@ -1,0 +1,34 @@
+{
+  "total_mining_areas": 42,
+  "total_area_hectares": 7976.647986293667,
+  "legal_areas": 30,
+  "illegal_areas": 12,
+  "regions_covered": [
+    "Jharia_Coalfield",
+    "Bailadila_Iron_Ore",
+    "Kolar_Gold_Fields",
+    "Singrauli_Coalfield",
+    "Rajasthan_Marble",
+    "Odisha_Bauxite",
+    "Goa_Iron_Ore",
+    "Andhra_Limestone"
+  ],
+  "states_covered": [
+    "Goa",
+    "Rajasthan",
+    "Andhra Pradesh",
+    "Madhya Pradesh",
+    "Odisha",
+    "Chhattisgarh",
+    "Karnataka",
+    "Jharkhand"
+  ],
+  "mineral_types": [
+    "Gold",
+    "Bauxite",
+    "Coal",
+    "Iron Ore",
+    "Limestone",
+    "Marble"
+  ]
+}

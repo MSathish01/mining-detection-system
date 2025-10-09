@@ -1,24 +1,24 @@
 NTRO DOCUMENT COMPREHENSIVE ANALYSIS REPORT
 ============================================================
-Generated on: 2025-10-09 08:47:27
+Generated on: 2025-10-09 10:24:46
 Document: Annexure_NTRO_SIH25232.pdf
 ============================================================
 
-📄 DOCUMENT INFORMATION
+DOCUMENT INFORMATION
 -------------------------
 Document Type: NTRO Annexure Document
 Total Pages: 1
 Creator: PDFium
 Creation Date: D:20250918162604
 
-📊 CONTENT STATISTICS
+CONTENT STATISTICS
 --------------------
 Total Words: 45
 Total Lines: 17
 Pages Analyzed: 1
 Keywords Found: 6
 
-🔍 KEYWORDS ANALYSIS
+KEYWORDS ANALYSIS
 --------------------
 
 Remote Sensing:
@@ -33,7 +33,7 @@ Technical Terms:
 Ntro Specific:
   • national technical research organisation
 
-📖 CONTENT PREVIEW
+CONTENT PREVIEW
 ----------------
 
 --- PAGE 1 ---
@@ -53,13 +53,13 @@ source satellite image) and ASTER/ STRM or any other DEM.
 
 
 
-📋 ANALYSIS SUMMARY
+ANALYSIS SUMMARY
 ------------------
-✅ PDF content successfully extracted and analyzed
-✅ Found 6 mining-related keywords
-✅ Identified 0 coordinate references
-✅ Extracted 0 date references
-✅ Document ready for integration with satellite detection system
+✓ PDF content successfully extracted and analyzed
+✓ Found 6 mining-related keywords
+✓ Identified 0 coordinate references
+✓ Extracted 0 date references
+✓ Document ready for integration with satellite detection system
 
 ============================================================
 Report generation completed successfully!

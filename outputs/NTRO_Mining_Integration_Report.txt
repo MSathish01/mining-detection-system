@@ -1,24 +1,24 @@
 NTRO-MINING DETECTION INTEGRATION REPORT
 ==================================================
-Generated: 2025-10-09 08:47:27
+Generated: 2025-10-09 10:24:46
 ==================================================
 
-📄 NTRO DOCUMENT ANALYSIS
+NTRO DOCUMENT ANALYSIS
 ----------------------------
-✅ NTRO Annexure document processed successfully
-✅ Analyzed 1 pages
-✅ Found 6 relevant keywords
-✅ Extracted 0 coordinate references
-✅ Identified 0 date references
+✓ NTRO Annexure document processed successfully
+✓ Analyzed 1 pages
+✓ Found 6 relevant keywords
+✓ Extracted 0 coordinate references
+✓ Identified 0 date references
 
-🛰️ SATELLITE DETECTION RESULTS
+SATELLITE DETECTION RESULTS
 ------------------------------
 Total Mining Areas Detected: 10
 
-🔍 INTEGRATION INSIGHTS
+INTEGRATION INSIGHTS
 ----------------------
 
-💡 RECOMMENDATIONS
+RECOMMENDATIONS
 -----------------
 1. Cross-verify satellite detections with NTRO ground truth data
 2. Use NTRO coordinate references for validation
@@ -26,7 +26,7 @@ Total Mining Areas Detected: 10
 4. Update monitoring protocols based on NTRO technical specifications
 5. Implement continuous monitoring using identified parameters
 
-🎯 NEXT STEPS
+NEXT STEPS
 -----------
 1. Review detailed NTRO analysis report
 2. Examine satellite detection visualizations

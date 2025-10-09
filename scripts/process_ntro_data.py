@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NTRO Dataset Processing Script - Clear & Easy to Understand
+NTRO Dataset Processing Script - Windows Compatible Version
 ===========================================================
 
 This script processes the NTRO Annexure PDF document for mining detection.
@@ -40,7 +40,7 @@ def extract_pdf_content(pdf_path):
     Returns:
         dict: Contains text content, metadata, and page information
     """
-    print("📄 Extracting content from PDF...")
+    print("Extracting content from PDF...")
     
     try:
         with open(pdf_path, 'rb') as file:
@@ -76,13 +76,13 @@ def extract_pdf_content(pdf_path):
                 'extraction_success': True
             }
             
-            print(f"✅ Successfully extracted {len(pdf_reader.pages)} pages")
-            print(f"📊 Total characters: {len(full_text):,}")
+            print(f"Successfully extracted {len(pdf_reader.pages)} pages")
+            print(f"Total characters: {len(full_text):,}")
             
             return result
             
     except Exception as e:
-        print(f"❌ Error reading PDF: {e}")
+        print(f"Error reading PDF: {e}")
         return {
             'full_text': '',
             'page_texts': [],
@@ -107,7 +107,7 @@ def analyze_ntro_content(pdf_data):
     Returns:
         dict: Comprehensive analysis results
     """
-    print("🔍 Analyzing NTRO document content...")
+    print("Analyzing NTRO document content...")
     
     if not pdf_data['extraction_success']:
         return {'analysis_success': False, 'error': 'PDF extraction failed'}
@@ -184,7 +184,7 @@ def analyze_ntro_content(pdf_data):
         'content_preview': pdf_data['full_text'][:500] + "..." if len(pdf_data['full_text']) > 500 else pdf_data['full_text']
     }
     
-    print(f"✅ Analysis complete - Found {content_stats['keywords_found_total']} relevant keywords")
+    print(f"Analysis complete - Found {content_stats['keywords_found_total']} relevant keywords")
     
     return analysis_result
 
@@ -268,10 +268,10 @@ def create_comprehensive_report(analysis_data, output_dir):
     Returns:
         str: Path to the created report file
     """
-    print("📝 Creating comprehensive analysis report...")
+    print("Creating comprehensive analysis report...")
     
     if not analysis_data['analysis_success']:
-        print("❌ Cannot create report - analysis failed")
+        print("Cannot create report - analysis failed")
         return None
     
     report_path = os.path.join(output_dir, 'NTRO_Comprehensive_Analysis.txt')
@@ -285,7 +285,7 @@ def create_comprehensive_report(analysis_data, output_dir):
         f.write("=" * 60 + "\n\n")
         
         # Document Information
-        f.write("📄 DOCUMENT INFORMATION\n")
+        f.write("DOCUMENT INFORMATION\n")
         f.write("-" * 25 + "\n")
         doc_info = analysis_data['document_info']
         f.write(f"Document Type: {doc_info['type']}\n")
@@ -299,7 +299,7 @@ def create_comprehensive_report(analysis_data, output_dir):
         f.write("\n")
         
         # Content Statistics
-        f.write("📊 CONTENT STATISTICS\n")
+        f.write("CONTENT STATISTICS\n")
         f.write("-" * 20 + "\n")
         stats = analysis_data['content_statistics']
         f.write(f"Total Words: {stats['total_words']:,}\n")
@@ -309,7 +309,7 @@ def create_comprehensive_report(analysis_data, output_dir):
         f.write("\n")
         
         # Keywords by Category
-        f.write("🔍 KEYWORDS ANALYSIS\n")
+        f.write("KEYWORDS ANALYSIS\n")
         f.write("-" * 20 + "\n")
         keywords = analysis_data['keywords_by_category']
         
@@ -323,7 +323,7 @@ def create_comprehensive_report(analysis_data, output_dir):
         
         # Coordinates Found
         if analysis_data['coordinates_found']:
-            f.write("🗺️ COORDINATES FOUND\n")
+            f.write("COORDINATES FOUND\n")
             f.write("-" * 18 + "\n")
             for coord in analysis_data['coordinates_found']:
                 f.write(f"  • {coord}\n")
@@ -331,7 +331,7 @@ def create_comprehensive_report(analysis_data, output_dir):
         
         # Dates Found
         if analysis_data['dates_found']:
-            f.write("📅 DATES FOUND\n")
+            f.write("DATES FOUND\n")
             f.write("-" * 12 + "\n")
             for date in analysis_data['dates_found']:
                 f.write(f"  • {date}\n")
@@ -340,7 +340,7 @@ def create_comprehensive_report(analysis_data, output_dir):
         # Numerical Data
         numbers = analysis_data['numbers_found']
         if any(numbers.values()):
-            f.write("🔢 NUMERICAL DATA\n")
+            f.write("NUMERICAL DATA\n")
             f.write("-" * 15 + "\n")
             
             if numbers['areas']:
@@ -361,29 +361,29 @@ def create_comprehensive_report(analysis_data, output_dir):
             f.write("\n")
         
         # Content Preview
-        f.write("📖 CONTENT PREVIEW\n")
+        f.write("CONTENT PREVIEW\n")
         f.write("-" * 16 + "\n")
         f.write(analysis_data['content_preview'])
         f.write("\n\n")
         
         # Analysis Summary
-        f.write("📋 ANALYSIS SUMMARY\n")
+        f.write("ANALYSIS SUMMARY\n")
         f.write("-" * 18 + "\n")
-        f.write("✅ PDF content successfully extracted and analyzed\n")
-        f.write(f"✅ Found {stats['keywords_found_total']} mining-related keywords\n")
-        f.write(f"✅ Identified {len(analysis_data['coordinates_found'])} coordinate references\n")
-        f.write(f"✅ Extracted {len(analysis_data['dates_found'])} date references\n")
-        f.write("✅ Document ready for integration with satellite detection system\n")
+        f.write("✓ PDF content successfully extracted and analyzed\n")
+        f.write(f"✓ Found {stats['keywords_found_total']} mining-related keywords\n")
+        f.write(f"✓ Identified {len(analysis_data['coordinates_found'])} coordinate references\n")
+        f.write(f"✓ Extracted {len(analysis_data['dates_found'])} date references\n")
+        f.write("✓ Document ready for integration with satellite detection system\n")
         
         f.write("\n" + "=" * 60 + "\n")
         f.write("Report generation completed successfully!\n")
     
-    print(f"✅ Comprehensive report saved to: {os.path.basename(report_path)}")
+    print(f"Comprehensive report saved to: {os.path.basename(report_path)}")
     return report_path
 
 def save_structured_data(analysis_data, output_dir):
     """Save analysis data in JSON format for programmatic use."""
-    print("💾 Saving structured data...")
+    print("Saving structured data...")
     
     json_path = os.path.join(output_dir, 'ntro_analysis_data.json')
     
@@ -401,7 +401,7 @@ def save_structured_data(analysis_data, output_dir):
     with open(json_path, 'w', encoding='utf-8') as f:
         json.dump(json_data, f, indent=2, ensure_ascii=False)
     
-    print(f"✅ Structured data saved to: {os.path.basename(json_path)}")
+    print(f"Structured data saved to: {os.path.basename(json_path)}")
     return json_path
 
 # ============================================================================
@@ -419,20 +419,20 @@ def integrate_with_mining_results(analysis_data, output_dir):
     Returns:
         bool: Success status
     """
-    print("🔗 Integrating NTRO data with mining detection results...")
+    print("Integrating NTRO data with mining detection results...")
     
     # Check for existing mining detection results
     mining_stats_path = os.path.join(output_dir, 'mining_stats.csv')
     
     if not os.path.exists(mining_stats_path):
-        print("⚠️ No existing mining detection results found")
-        print("💡 Run the mining detection pipeline first: python run_pipeline.py")
+        print("No existing mining detection results found")
+        print("Run the mining detection pipeline first: python run_pipeline.py")
         return False
     
     try:
         # Read existing mining results
         mining_stats = pd.read_csv(mining_stats_path)
-        print(f"📊 Found {len(mining_stats)} mining detection records")
+        print(f"Found {len(mining_stats)} mining detection records")
         
         # Create integration report
         integration_path = os.path.join(output_dir, 'NTRO_Mining_Integration_Report.txt')
@@ -444,19 +444,19 @@ def integrate_with_mining_results(analysis_data, output_dir):
             f.write("=" * 50 + "\n\n")
             
             # NTRO Analysis Summary
-            f.write("📄 NTRO DOCUMENT ANALYSIS\n")
+            f.write("NTRO DOCUMENT ANALYSIS\n")
             f.write("-" * 28 + "\n")
-            f.write("✅ NTRO Annexure document processed successfully\n")
+            f.write("✓ NTRO Annexure document processed successfully\n")
             
             stats = analysis_data['content_statistics']
-            f.write(f"✅ Analyzed {stats['pages_analyzed']} pages\n")
-            f.write(f"✅ Found {stats['keywords_found_total']} relevant keywords\n")
-            f.write(f"✅ Extracted {len(analysis_data['coordinates_found'])} coordinate references\n")
-            f.write(f"✅ Identified {len(analysis_data['dates_found'])} date references\n")
+            f.write(f"✓ Analyzed {stats['pages_analyzed']} pages\n")
+            f.write(f"✓ Found {stats['keywords_found_total']} relevant keywords\n")
+            f.write(f"✓ Extracted {len(analysis_data['coordinates_found'])} coordinate references\n")
+            f.write(f"✓ Identified {len(analysis_data['dates_found'])} date references\n")
             f.write("\n")
             
             # Mining Detection Summary
-            f.write("🛰️ SATELLITE DETECTION RESULTS\n")
+            f.write("SATELLITE DETECTION RESULTS\n")
             f.write("-" * 30 + "\n")
             f.write(f"Total Mining Areas Detected: {len(mining_stats)}\n")
             
@@ -475,7 +475,7 @@ def integrate_with_mining_results(analysis_data, output_dir):
             f.write("\n")
             
             # Integration Insights
-            f.write("🔍 INTEGRATION INSIGHTS\n")
+            f.write("INTEGRATION INSIGHTS\n")
             f.write("-" * 22 + "\n")
             
             # Check for mining-related keywords in NTRO data
@@ -483,14 +483,14 @@ def integrate_with_mining_results(analysis_data, output_dir):
             legal_keywords = analysis_data['keywords_by_category'].get('legal_compliance', [])
             
             if mining_keywords:
-                f.write(f"✅ NTRO document contains {len(mining_keywords)} mining operation references\n")
+                f.write(f"✓ NTRO document contains {len(mining_keywords)} mining operation references\n")
             if legal_keywords:
-                f.write(f"✅ NTRO document contains {len(legal_keywords)} legal compliance references\n")
+                f.write(f"✓ NTRO document contains {len(legal_keywords)} legal compliance references\n")
             
             f.write("\n")
             
             # Recommendations
-            f.write("💡 RECOMMENDATIONS\n")
+            f.write("RECOMMENDATIONS\n")
             f.write("-" * 17 + "\n")
             f.write("1. Cross-verify satellite detections with NTRO ground truth data\n")
             f.write("2. Use NTRO coordinate references for validation\n")
@@ -499,12 +499,12 @@ def integrate_with_mining_results(analysis_data, output_dir):
             f.write("5. Implement continuous monitoring using identified parameters\n")
             
             if illegal_count > 0:
-                f.write("6. ⚠️ PRIORITY: Investigate illegal mining areas immediately\n")
+                f.write("6. PRIORITY: Investigate illegal mining areas immediately\n")
             
             f.write("\n")
             
             # Next Steps
-            f.write("🎯 NEXT STEPS\n")
+            f.write("NEXT STEPS\n")
             f.write("-" * 11 + "\n")
             f.write("1. Review detailed NTRO analysis report\n")
             f.write("2. Examine satellite detection visualizations\n")
@@ -512,11 +512,11 @@ def integrate_with_mining_results(analysis_data, output_dir):
             f.write("4. Generate compliance monitoring dashboard\n")
             f.write("5. Schedule regular monitoring updates\n")
         
-        print(f"✅ Integration report saved to: {os.path.basename(integration_path)}")
+        print(f"Integration report saved to: {os.path.basename(integration_path)}")
         return True
         
     except Exception as e:
-        print(f"❌ Error during integration: {e}")
+        print(f"Error during integration: {e}")
         return False
 
 # ============================================================================
@@ -528,8 +528,8 @@ def main():
     Main function that orchestrates the entire NTRO processing workflow.
     """
     print("\n" + "=" * 70)
-    print("🚀 NTRO DATASET PROCESSING SYSTEM")
-    print("   Clear, Easy-to-Understand Mining Detection Analysis")
+    print("NTRO DATASET PROCESSING SYSTEM")
+    print("Clear, Easy-to-Understand Mining Detection Analysis")
     print("=" * 70)
     print()
     
@@ -544,13 +544,13 @@ def main():
     
     # Check if PDF exists
     if not os.path.exists(pdf_path):
-        print(f"❌ ERROR: PDF file not found at {pdf_path}")
-        print("💡 Please ensure the NTRO PDF file is in the correct location")
+        print(f"ERROR: PDF file not found at {pdf_path}")
+        print("Please ensure the NTRO PDF file is in the correct location")
         return False
     
-    print(f"📁 Project Directory: {project_dir}")
-    print(f"📄 Processing PDF: {os.path.basename(pdf_path)}")
-    print(f"📂 Output Directory: {output_dir}")
+    print(f"Project Directory: {project_dir}")
+    print(f"Processing PDF: {os.path.basename(pdf_path)}")
+    print(f"Output Directory: {output_dir}")
     print()
     
     try:
@@ -560,7 +560,7 @@ def main():
         pdf_data = extract_pdf_content(pdf_path)
         
         if not pdf_data['extraction_success']:
-            print("❌ PDF extraction failed")
+            print("PDF extraction failed")
             return False
         
         print()
@@ -571,7 +571,7 @@ def main():
         analysis_data = analyze_ntro_content(pdf_data)
         
         if not analysis_data['analysis_success']:
-            print("❌ Content analysis failed")
+            print("Content analysis failed")
             return False
         
         print()
@@ -593,23 +593,23 @@ def main():
         
         # Final Summary
         print("=" * 70)
-        print("🎉 PROCESSING COMPLETED SUCCESSFULLY!")
+        print("PROCESSING COMPLETED SUCCESSFULLY!")
         print("=" * 70)
         
-        print("\n📊 RESULTS SUMMARY:")
+        print("\nRESULTS SUMMARY:")
         stats = analysis_data['content_statistics']
         print(f"   • Pages Processed: {stats['pages_analyzed']}")
         print(f"   • Keywords Found: {stats['keywords_found_total']}")
         print(f"   • Coordinates Extracted: {len(analysis_data['coordinates_found'])}")
         print(f"   • Dates Identified: {len(analysis_data['dates_found'])}")
         
-        print("\n📁 FILES GENERATED:")
+        print("\nFILES GENERATED:")
         print(f"   • Comprehensive Report: {os.path.basename(report_path)}")
         print(f"   • Structured Data: {os.path.basename(json_path)}")
         if integration_success:
             print("   • Integration Report: NTRO_Mining_Integration_Report.txt")
         
-        print("\n🎯 NEXT STEPS:")
+        print("\nNEXT STEPS:")
         print("   1. Review the comprehensive analysis report")
         print("   2. Examine the structured JSON data")
         if integration_success:
@@ -623,15 +623,15 @@ def main():
         return True
         
     except Exception as e:
-        print(f"\n❌ UNEXPECTED ERROR: {e}")
-        print("💡 Please check the error details and try again")
+        print(f"\nUNEXPECTED ERROR: {e}")
+        print("Please check the error details and try again")
         return False
 
 if __name__ == "__main__":
     success = main()
     if not success:
-        print("\n⚠️ Processing failed. Check the error messages above.")
+        print("\nProcessing failed. Check the error messages above.")
         sys.exit(1)
     else:
-        print("\n✅ All processing completed successfully!")
+        print("\nAll processing completed successfully!")
         sys.exit(0)

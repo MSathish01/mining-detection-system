@@ -1,0 +1,139 @@
+{
+  "compliance": [
+    {
+      "type": "COMPLIANCE_STATUS",
+      "priority": "LOW",
+      "title": "Acceptable Compliance Levels",
+      "description": "Most mining areas (100.0%) are operating legally. Continue monitoring to maintain compliance.",
+      "recommendations": [
+        "Maintain current monitoring protocols",
+        "Focus resources on remaining illegal areas",
+        "Implement preventive measures for legal areas",
+        "Regular compliance audits"
+      ],
+      "impact": "LOW",
+      "urgency": "ROUTINE"
+    }
+  ],
+  "environmental": [
+    {
+      "type": "ENVIRONMENTAL_ALERT",
+      "priority": "HIGH",
+      "title": "Significant Environmental Impact Detected",
+      "description": "Total mining area of 4136 hectares represents substantial environmental disturbance. Large-scale ecosystem impact likely.",
+      "recommendations": [
+        "Conduct comprehensive environmental impact assessment",
+        "Implement mandatory restoration requirements",
+        "Monitor water quality in affected watersheds",
+        "Assess impact on local wildlife habitats"
+      ],
+      "metrics": {
+        "total_area_hectares": 4135.996446927902,
+        "large_operations": 9,
+        "average_size": 98.47610587923576
+      }
+    },
+    {
+      "type": "ECOSYSTEM_RISK",
+      "priority": "MEDIUM",
+      "title": "Ecosystem Fragmentation Risk",
+      "description": "9 large mining operations detected. Risk of ecosystem fragmentation and cumulative environmental damage.",
+      "recommendations": [
+        "Establish ecological corridors between mining areas",
+        "Implement coordinated restoration planning",
+        "Monitor cumulative environmental effects",
+        "Require environmental bonds for large operations"
+      ]
+    }
+  ],
+  "economic": [
+    {
+      "type": "ECONOMIC_ANALYSIS",
+      "priority": "MEDIUM",
+      "title": "Economic Impact Assessment",
+      "description": "Legal mining operations generate approximately $0 in annual revenue. Illegal operations result in estimated $0 in lost tax revenue.",
+      "recommendations": [
+        "Implement digital revenue tracking systems",
+        "Strengthen tax collection from legal operations",
+        "Convert illegal operations to legal status where appropriate",
+        "Develop economic incentives for compliance"
+      ],
+      "metrics": {
+        "legal_revenue_estimate": 0,
+        "lost_tax_revenue": 0.0,
+        "legal_area_hectares": 0,
+        "illegal_area_hectares": 0
+      }
+    }
+  ],
+  "operational": [
+    {
+      "type": "NTRO_INTEGRATION",
+      "priority": "MEDIUM",
+      "title": "NTRO Data Integration Success",
+      "description": "Successfully integrated NTRO dataset with 6 relevant keywords identified. Ground truth validation capabilities enhanced.",
+      "recommendations": [
+        "Use NTRO data for validation of satellite detections",
+        "Cross-reference NTRO coordinates with detected areas",
+        "Implement NTRO-based quality assurance protocols",
+        "Regular updates from NTRO data sources"
+      ]
+    },
+    {
+      "type": "ANOMALY_ALERT",
+      "priority": "MEDIUM",
+      "title": "Anomalous Patterns Detected",
+      "description": "3 anomalous mining patterns identified. These may indicate unusual or suspicious activities.",
+      "recommendations": [
+        "Investigate anomalous patterns immediately",
+        "Review historical data for similar patterns",
+        "Enhance detection algorithms based on findings",
+        "Implement automated anomaly alerts"
+      ]
+    }
+  ],
+  "predictive": [
+    {
+      "type": "GROWTH_PREDICTION",
+      "priority": "HIGH",
+      "title": "Rapid Mining Expansion Predicted",
+      "description": "Current trend indicates 1.5 new mining areas per month. Significant expansion expected in next 6 months.",
+      "recommendations": [
+        "Prepare additional monitoring resources",
+        "Review environmental capacity limits",
+        "Strengthen permit processing capabilities",
+        "Implement proactive compliance measures"
+      ],
+      "forecast": {
+        "growth_rate_monthly": 1.5441188242571195,
+        "projected_6_month_increase": 9.264712945542717
+      }
+    },
+    {
+      "type": "ILLEGAL_GROWTH_WARNING",
+      "priority": "HIGH",
+      "title": "Illegal Mining Expansion Trend",
+      "description": "Illegal mining activities growing at 1.0 areas per month. Enforcement measures may be insufficient.",
+      "recommendations": [
+        "Increase enforcement patrol frequency",
+        "Implement predictive enforcement deployment",
+        "Strengthen legal penalties for violations",
+        "Enhance early detection capabilities"
+      ]
+    }
+  ],
+  "strategic_recommendations": [
+    {
+      "level": "STRATEGIC",
+      "title": "Long-term Mining Governance Framework",
+      "description": "Establish comprehensive framework for sustainable mining governance.",
+      "actions": [
+        "Develop integrated mining management system",
+        "Implement predictive analytics for proactive management",
+        "Establish stakeholder engagement protocols",
+        "Create sustainable mining development guidelines"
+      ],
+      "timeline": "LONG-TERM (3-6 months)"
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "risk_assessment": [
+    {
+      "polygon_id": 0,
+      "risk_score": 33,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 1,
+      "risk_score": 26,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 2,
+      "risk_score": 21,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 3,
+      "risk_score": 38,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 4,
+      "risk_score": 45,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "High - Near boundaries",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 5,
+      "risk_score": 38,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "High - Near boundaries",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 6,
+      "risk_score": 36,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 7,
+      "risk_score": 21,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 8,
+      "risk_score": 38,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 9,
+      "risk_score": 33,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 10,
+      "risk_score": 31,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 11,
+      "risk_score": 48,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Medium - Moderate area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 12,
+      "risk_score": 36,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 13,
+      "risk_score": 46,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "High - Large area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 14,
+      "risk_score": 41,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "High - Large area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 15,
+      "risk_score": 38,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 16,
+      "risk_score": 31,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 17,
+      "risk_score": 31,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 18,
+      "risk_score": 36,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 19,
+      "risk_score": 26,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 20,
+      "risk_score": 41,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "High - Large area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 21,
+      "risk_score": 21,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 22,
+      "risk_score": 31,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 23,
+      "risk_score": 33,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "High - Near boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 24,
+      "risk_score": 38,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 25,
+      "risk_score": 38,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 26,
+      "risk_score": 31,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 27,
+      "risk_score": 41,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 28,
+      "risk_score": 31,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 29,
+      "risk_score": 46,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "High - Large area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 30,
+      "risk_score": 31,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 31,
+      "risk_score": 26,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 32,
+      "risk_score": 36,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 33,
+      "risk_score": 38,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 34,
+      "risk_score": 38,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 35,
+      "risk_score": 36,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "High - Large area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 36,
+      "risk_score": 26,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Medium - Moderate sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 37,
+      "risk_score": 48,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "High - Large area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 38,
+      "risk_score": 21,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 39,
+      "risk_score": 26,
+      "risk_level": "Low",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "Low - Small area",
+        "proximity_risk": "Medium - Moderate distance",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "Low - Clean record"
+      }
+    },
+    {
+      "polygon_id": 40,
+      "risk_score": 58,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "High - Large area",
+        "proximity_risk": "Low - Far from boundaries",
+        "env_risk": "High - Sensitive area",
+        "history_risk": "High - Previous violations"
+      }
+    },
+    {
+      "polygon_id": 41,
+      "risk_score": 58,
+      "risk_level": "Medium",
+      "details": {
+        "legal_risk": "Low - Legal mining",
+        "size_risk": "High - Large area",
+        "proximity_risk": "High - Near boundaries",
+        "env_risk": "Low - Low sensitivity",
+        "history_risk": "High - Previous violations"
+      }
+    }
+  ],
+  "risk_summary": {
+    "high_risk_count": 0,
+    "medium_risk_count": 10,
+    "low_risk_count": 32,
+    "average_risk_score": 35.38095238095238,
+    "highest_risk_score": "58",
+    "total_areas_assessed": 42
+  },
+  "clustering": {
+    "cluster_labels": [
+      1,
+      3,
+      2,
+      2,
+      3,
+      3,
+      1,
+      3,
+      1,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      0,
+      3,
+      2,
+      2,
+      2,
+      4,
+      1,
+      3,
+      1,
+      2,
+      2,
+      1,
+      3,
+      1,
+      4,
+      2,
+      2,
+      1,
+      2,
+      3,
+      4,
+      3,
+      4,
+      2,
+      1,
+      1,
+      1
+    ],
+    "cluster_analysis": [
+      {
+        "cluster_id": 0,
+        "size": 1,
+        "avg_area": 0.0524253189629742,
+        "illegal_ratio": 0.0,
+        "characteristics": "Low-risk cluster with mostly legal mining (avg: 0.1 ha)"
+      },
+      {
+        "cluster_id": 1,
+        "size": 11,
+        "avg_area": 60.55007126596849,
+        "illegal_ratio": 0.0,
+        "characteristics": "Low-risk cluster with mostly legal mining (avg: 60.6 ha)"
+      },
+      {
+        "cluster_id": 2,
+        "size": 12,
+        "avg_area": 0.1730012485758964,
+        "illegal_ratio": 0.0,
+        "characteristics": "Low-risk cluster with mostly legal mining (avg: 0.2 ha)"
+      },
+      {
+        "cluster_id": 3,
+        "size": 14,
+        "avg_area": 48.382086422979164,
+        "illegal_ratio": 0.0,
+        "characteristics": "Low-risk cluster with mostly legal mining (avg: 48.4 ha)"
+      },
+      {
+        "cluster_id": 4,
+        "size": 4,
+        "avg_area": 697.6170031946666,
+        "illegal_ratio": 0.0,
+        "characteristics": "Low-risk cluster with mostly legal mining (avg: 697.6 ha)"
+      }
+    ],
+    "n_clusters": 5,
+    "feature_names": [
+      "area_hectares",
+      "is_illegal",
+      "vegetation_index",
+      "slope",
+      "road_distance",
+      "water_distance"
+    ]
+  },
+  "trend_analysis": {
+    "historical_data": [
+      {
+        "date": "2023-01-31 00:00:00",
+        "total_mining_areas": 9.770785969790923,
+        "illegal_mining_areas": 6.190201130921474,
+        "legal_mining_areas": 3.5805848388694494
+      },
+      {
+        "date": "2023-02-28 00:00:00",
+        "total_mining_areas": 12.880844962876216,
+        "illegal_mining_areas": 6.807103295357679,
+        "legal_mining_areas": 6.0737416675185365
+      },
+      {
+        "date": "2023-03-31 00:00:00",
+        "total_mining_areas": 17.9271886223762,
+        "illegal_mining_areas": 10.621885160940238,
+        "legal_mining_areas": 7.305303461435962
+      },
+      {
+        "date": "2023-04-30 00:00:00",
+        "total_mining_areas": 20.003918597035373,
+        "illegal_mining_areas": 11.449734021277331,
+        "legal_mining_areas": 8.554184575758041
+      },
+      {
+        "date": "2023-05-31 00:00:00",
+        "total_mining_areas": 20.84583578029458,
+        "illegal_mining_areas": 12.759011289676044,
+        "legal_mining_areas": 8.086824490618534
+      },
+      {
+        "date": "2023-06-30 00:00:00",
+        "total_mining_areas": 18.614022773972312,
+        "illegal_mining_areas": 10.21117467503139,
+        "legal_mining_areas": 8.402848098940922
+      },
+      {
+        "date": "2023-07-31 00:00:00",
+        "total_mining_areas": 18.670799681936103,
+        "illegal_mining_areas": 11.934727814391387,
+        "legal_mining_areas": 6.736071867544716
+      },
+      {
+        "date": "2023-08-31 00:00:00",
+        "total_mining_areas": 19.06363265307439,
+        "illegal_mining_areas": 10.784981076878811,
+        "legal_mining_areas": 8.278651576195578
+      },
+      {
+        "date": "2023-09-30 00:00:00",
+        "total_mining_areas": 18.90211406825345,
+        "illegal_mining_areas": 10.699873089145942,
+        "legal_mining_areas": 8.202240979107508
+      },
+      {
+        "date": "2023-10-31 00:00:00",
+        "total_mining_areas": 24.86147798190995,
+        "illegal_mining_areas": 15.50776906173288,
+        "legal_mining_areas": 9.35370892017707
+      },
+      {
+        "date": "2023-11-30 00:00:00",
+        "total_mining_areas": 22.04520328799748,
+        "illegal_mining_areas": 14.342589586089442,
+        "legal_mining_areas": 7.702613701908039
+      },
+      {
+        "date": "2023-12-31 00:00:00",
+        "total_mining_areas": 26.36427245465781,
+        "illegal_mining_areas": 16.55199944571462,
+        "legal_mining_areas": 9.81227300894319
+      },
+      {
+        "date": "2024-01-31 00:00:00",
+        "total_mining_areas": 34.28553277385797,
+        "illegal_mining_areas": 21.4093531571271,
+        "legal_mining_areas": 12.876179616730873
+      },
+      {
+        "date": "2024-02-29 00:00:00",
+        "total_mining_areas": 36.203998993938306,
+        "illegal_mining_areas": 23.085340919554955,
+        "legal_mining_areas": 13.118658074383351
+      },
+      {
+        "date": "2024-03-31 00:00:00",
+        "total_mining_areas": 36.41972208413948,
+        "illegal_mining_areas": 22.091139890196782,
+        "legal_mining_areas": 14.328582193942697
+      },
+      {
+        "date": "2024-04-30 00:00:00",
+        "total_mining_areas": 37.571251444389944,
+        "illegal_mining_areas": 21.899020013632686,
+        "legal_mining_areas": 15.672231430757257
+      },
+      {
+        "date": "2024-05-31 00:00:00",
+        "total_mining_areas": 40.56933521747185,
+        "illegal_mining_areas": 24.15848736386556,
+        "legal_mining_areas": 16.410847853606292
+      },
+      {
+        "date": "2024-06-30 00:00:00",
+        "total_mining_areas": 41.67940461306395,
+        "illegal_mining_areas": 25.257504722406363,
+        "legal_mining_areas": 16.42189989065759
+      },
+      {
+        "date": "2024-07-31 00:00:00",
+        "total_mining_areas": 43.635551163273604,
+        "illegal_mining_areas": 27.573122451689315,
+        "legal_mining_areas": 16.06242871158429
+      },
+      {
+        "date": "2024-08-31 00:00:00",
+        "total_mining_areas": 40.215214178429314,
+        "illegal_mining_areas": 24.44969718349854,
+        "legal_mining_areas": 15.765516994930774
+      },
+      {
+        "date": "2024-09-30 00:00:00",
+        "total_mining_areas": 40.73374313279625,
+        "illegal_mining_areas": 25.221182819360585,
+        "legal_mining_areas": 15.512560313435664
+      },
+      {
+        "date": "2024-10-31 00:00:00",
+        "total_mining_areas": 40.21766289223342,
+        "illegal_mining_areas": 25.31310402448195,
+        "legal_mining_areas": 14.904558867751469
+      },
+      {
+        "date": "2024-11-30 00:00:00",
+        "total_mining_areas": 44.338174749511616,
+        "illegal_mining_areas": 25.129637382602446,
+        "legal_mining_areas": 19.20853736690917
+      },
+      {
+        "date": "2024-12-31 00:00:00",
+        "total_mining_areas": 45.14487249591104,
+        "illegal_mining_areas": 28.093992512815262,
+        "legal_mining_areas": 17.050879983095776
+      }
+    ],
+    "forecast_data": [
+      {
+        "date": "2025-01-31 00:00:00",
+        "predicted_total": 48.92500866043031,
+        "predicted_illegal": 30.003673481894154
+      },
+      {
+        "date": "2025-02-28 00:00:00",
+        "predicted_total": 50.46912748468743,
+        "predicted_illegal": 30.965491920151052
+      },
+      {
+        "date": "2025-03-31 00:00:00",
+        "predicted_total": 52.013246308944545,
+        "predicted_illegal": 31.927310358407958
+      },
+      {
+        "date": "2025-04-30 00:00:00",
+        "predicted_total": 53.557365133201664,
+        "predicted_illegal": 32.88912879666486
+      },
+      {
+        "date": "2025-05-31 00:00:00",
+        "predicted_total": 55.10148395745879,
+        "predicted_illegal": 33.85094723492176
+      },
+      {
+        "date": "2025-06-30 00:00:00",
+        "predicted_total": 56.64560278171591,
+        "predicted_illegal": 34.81276567317867
+      }
+    ],
+    "trends": {
+      "total_mining_slope": 1.5441188242571195,
+      "total_mining_r_squared": 0.9200018096041725,
+      "illegal_mining_slope": 0.9618184382569028,
+      "illegal_mining_r_squared": 0.9126716571986503
+    }
+  },
+  "anomaly_detection": {
+    "anomalies": [
+      {
+        "polygon_id": 29,
+        "area_hectares": 960.8572795169432,
+        "z_score": 3.9168873593198668,
+        "anomaly_type": "Unusually Large",
+        "severity": "High"
+      },
+      {
+        "polygon_id": 35,
+        "area_hectares": 699.974067347534,
+        "z_score": 2.7319703095949284,
+        "anomaly_type": "Unusually Large",
+        "severity": "Medium"
+      },
+      {
+        "polygon_id": 37,
+        "area_hectares": 635.5349675496849,
+        "z_score": 2.439291499852983,
+        "anomaly_type": "Unusually Large",
+        "severity": "Medium"
+      }
+    ],
+    "total_anomalies": 3,
+    "area_statistics": {
+      "mean_area": 98.47610587923576,
+      "std_area": 220.1700213782641,
+      "anomaly_threshold": 2
+    }
+  }
+}

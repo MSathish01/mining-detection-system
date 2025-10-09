@@ -1,0 +1,92 @@
+ADVANCED MINING ANALYTICS REPORT
+==================================================
+Generated: 2025-10-09 10:11:43
+==================================================
+
+RISK ASSESSMENT ANALYSIS
+-------------------------
+Total Areas Assessed: 42
+Average Risk Score: 35.4/100
+Highest Risk Score: 58/100
+
+Risk Distribution:
+  High Risk (70-100): 0 areas
+  Medium Risk (40-69): 10 areas
+  Low Risk (0-39): 32 areas
+
+Top 5 Highest Risk Areas:
+  1. Polygon 40: 58/100 (Medium)
+  2. Polygon 41: 58/100 (Medium)
+  3. Polygon 11: 48/100 (Medium)
+  4. Polygon 37: 48/100 (Medium)
+  5. Polygon 13: 46/100 (Medium)
+
+CLUSTERING ANALYSIS
+--------------------
+Number of Clusters Identified: 5
+
+Cluster 0:
+  Size: 1 areas
+  Average Area: 0.1 hectares
+  Illegal Mining Ratio: 0.0%
+  Characteristics: Low-risk cluster with mostly legal mining (avg: 0.1 ha)
+
+Cluster 1:
+  Size: 11 areas
+  Average Area: 60.6 hectares
+  Illegal Mining Ratio: 0.0%
+  Characteristics: Low-risk cluster with mostly legal mining (avg: 60.6 ha)
+
+Cluster 2:
+  Size: 12 areas
+  Average Area: 0.2 hectares
+  Illegal Mining Ratio: 0.0%
+  Characteristics: Low-risk cluster with mostly legal mining (avg: 0.2 ha)
+
+Cluster 3:
+  Size: 14 areas
+  Average Area: 48.4 hectares
+  Illegal Mining Ratio: 0.0%
+  Characteristics: Low-risk cluster with mostly legal mining (avg: 48.4 ha)
+
+Cluster 4:
+  Size: 4 areas
+  Average Area: 697.6 hectares
+  Illegal Mining Ratio: 0.0%
+  Characteristics: Low-risk cluster with mostly legal mining (avg: 697.6 ha)
+
+TREND ANALYSIS & FORECASTING
+------------------------------
+Historical Trends:
+  Total Mining Growth Rate: 1.54 areas/month
+  Trend Reliability (R²): 0.920
+  Illegal Mining Growth Rate: 0.96 areas/month
+  Illegal Trend Reliability (R²): 0.913
+
+6-Month Forecast:
+  Predicted Total Areas by 2025-06: 57
+  Predicted Illegal Areas: 35
+
+ANOMALY DETECTION
+------------------
+Total Anomalies Detected: 3
+
+Detected Anomalies:
+  • Unusually Large (Severity: High)
+    Area: 960.9 hectares
+  • Unusually Large (Severity: Medium)
+    Area: 700.0 hectares
+  • Unusually Large (Severity: Medium)
+    Area: 635.5 hectares
+
+RECOMMENDATIONS
+---------------
+Based on advanced analytics:
+
+2. Review 3 anomalous patterns for potential violations
+3. Implement continuous monitoring based on identified patterns
+4. Focus enforcement resources on high-risk clusters
+5. Use predictive models for proactive monitoring
+
+==================================================
+Advanced analytics report completed.
