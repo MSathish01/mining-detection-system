@@ -1,0 +1,53 @@
+{
+  "analysis_timestamp": "2025-10-09T08:47:27.145625",
+  "document_analysis": {
+    "analysis_success": true,
+    "document_info": {
+      "type": "NTRO Annexure Document",
+      "analysis_date": "2025-10-09T08:47:27.142619",
+      "metadata": {
+        "title": "Unknown",
+        "author": "Unknown",
+        "creator": "PDFium",
+        "pages": 1,
+        "creation_date": "D:20250918162604"
+      }
+    },
+    "content_statistics": {
+      "total_words": 45,
+      "total_lines": 17,
+      "pages_analyzed": 1,
+      "keywords_found_total": 6
+    },
+    "keywords_by_category": {
+      "mining_operations": [],
+      "legal_compliance": [],
+      "remote_sensing": [
+        "satellite",
+        "remote sensing",
+        "landsat",
+        "sentinel"
+      ],
+      "technical_terms": [
+        "dem"
+      ],
+      "ntro_specific": [
+        "national technical research organisation"
+      ]
+    },
+    "coordinates_found": [],
+    "dates_found": [],
+    "numbers_found": {
+      "areas": [],
+      "distances": [],
+      "elevations": [],
+      "other": []
+    },
+    "content_preview": "\n--- PAGE 1 ---\nPage 8 of 36 \n Example:  \n \n \n \nOrganisation:  National Technical Research Organisation  \nCategory:  Software  \nTheme:  Remote Sensing  \nYoutube Link/Video Link: NA \nDataset link:  Open -source  Remote Sensing data (Sentinel, Landsat or any open \nsource satellite image) and ASTER/ STRM or any other DEM.   \n \n \n\n"
+  },
+  "processing_info": {
+    "script_version": "2.0",
+    "processing_date": "2025-10-09",
+    "status": "completed"
+  }
+}

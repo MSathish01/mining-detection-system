@@ -1,0 +1,25 @@
+NTRO Dataset Analysis Report
+==================================================
+
+Document Type: NTRO Annexure
+Keywords Found: satellite
+
+Content Summary:
+--------------------
+Page 8 of 36 
+ Example:  
+ 
+ 
+ 
+Organisation:  National Technical Research Organisation  
+Category:  Software  
+Theme:  Remote Sensing  
+Youtube Link/Video Link: NA 
+Dataset link:  Open -source  Remote Sensing data (Sentinel, Landsat or any open 
+source satellite image) and ASTER/ STRM or any other DEM.   
+ 
+ 
+
+
+
+Analysis Complete.
