@@ -1,5 +1,5 @@
 # 🎯 Mining Detection System - Presentation Summary
-## SIH25232: Smart Mining Surveillance Solution
+## Smart Mining Surveillance Solution
 
 ---
 
@@ -216,4 +216,4 @@ We've built a **complete, working system** that solves a **critical government p
 **Deployment Ready**: Can be operational in any district within 1 week
 **Support**: Full documentation, training, and technical support included
 
-**Let's make India's mining sector more transparent and sustainable!**
+**Let's make mining operations more transparent and sustainable!**
